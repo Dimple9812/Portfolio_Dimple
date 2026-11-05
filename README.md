@@ -9,6 +9,7 @@ An interactive portfolio for a Java / Spring Boot and MERN full stack engineer. 
 - **Work:** 8 main projects with metrics, tech stack, live demo and GitHub links (MarketFlow, MeshPay, ReferBoard, CodeSage AI, Distributed Ticket Booking, TeamOS, CanvasHub, Cloud Storage)
 - **Smaller builds:** CINÉPOP (3D popcorn site), SCAIMS, Fitness Tracker, Train Ticket Booking, To-Do List
 - **Experience:** Jellyfish Technologies, Harman Connected Services (client: Mercedes-Benz)
+- **Problem solving:** 600+ problems solved on [LeetCode](https://leetcode.com/u/Dimp_98/), linked from the hero, skills and contact sections
 - **Skills, education and certifications, contact**
 
 ## Tech
@@ -45,3 +46,4 @@ It's a static site. Import this repo into Vercel (framework: Other, no build com
 - Email: dimple98y@gmail.com
 - LinkedIn: https://www.linkedin.com/in/dimple-yadav-1273861b5/
 - GitHub: https://github.com/Dimple9812
+- LeetCode: https://leetcode.com/u/Dimp_98/ (600+ problems solved)
