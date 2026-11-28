@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dimple Yadav Portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Dimple Yadav, Full Stack Software Engineer (Java, Spring Boot, MERN). An interactive portfolio tree whose fruits are her projects.">
+<meta name="description" content="Dimple Yadav, AI Engineer and Full Stack Software Engineer (LLMs, RAG, AI agents, Java, Spring Boot). An interactive portfolio tree whose fruits are her projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap">
@@ -236,21 +236,22 @@ section.block{padding-block:72px}
   <canvas id="treeCanvas" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="tree-wrap" id="treeWrap">
-      <div class="stage" id="stage" role="img" aria-label="An illustrated tree whose leaves are letters spelling PORTFOLIO and whose eight fruits are Dimple's projects. Drag across it, click it or press S to shake the leaves loose."></div>
+      <div class="stage" id="stage" role="img" aria-label="An illustrated tree whose leaves are letters spelling PORTFOLIO and whose eleven fruits are Dimple's projects. Drag across it, click it or press S to shake the leaves loose."></div>
       <div class="fruits" id="fruits"></div>
     </div>
 
     <div class="intro">
-      <span class="tag"><i aria-hidden="true"></i>Full Stack Engineer · Open to new roles</span>
+      <span class="tag"><i aria-hidden="true"></i>AI Engineer · Full Stack · Open to new roles</span>
       <p class="hi">Hi, I'm Dimple.</p>
       <h1 class="headline"><span class="w" style="--i:0">I</span> <span class="w" style="--i:1">build</span> <span class="w" style="--i:2">systems</span> <span class="w" style="--i:3">that</span> <span class="w grow" style="--i:4">grow</span> <span class="w" style="--i:5">with</span> <span class="w" style="--i:6">people.</span></h1>
-      <p class="lede">3.5 years building Java and Spring Boot microservices for Mercedes-Benz infotainment at Harman, plus eight full-stack builds on Kafka, Redis, PostgreSQL, MongoDB and React. Every fruit on this tree is a project. Give it a shake and see what falls out.</p>
+      <p class="lede">I build AI systems that hold up in production: RAG with cited answers, agents with guardrails, and LLM gateways that cut cost. Before that, 3.5 years building Java and Spring Boot microservices for Mercedes-Benz infotainment at Harman. Every fruit on this tree is a project. Give it a shake and see what falls out.</p>
       <div class="ctas">
         <a class="btn btn-dark" href="#work">Pick my work →</a>
         <button class="btn btn-light" id="shakeBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Shake the tree</button>
       </div>
       <ul class="skills-row">
-        <li><span style="color:#FF5A36">✦</span>Java &amp; Spring Boot</li>
+        <li><span style="color:#FF5A36">✦</span>LLMs, RAG &amp; AI agents</li>
+        <li><span style="color:#FF9F1C">✦</span>Java &amp; Spring Boot</li>
         <li><span style="color:#F7B500">✦</span>Microservices &amp; Kafka</li>
         <li><span style="color:#2A7BFF">✦</span>React &amp; TypeScript</li>
         <li><span style="color:#7B4DFF">✦</span>Node.js &amp; MongoDB</li>
@@ -264,7 +265,7 @@ section.block{padding-block:72px}
 <section class="block" id="work">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">Work · 8 projects</p><h2 class="h2">Every fruit, <em>picked</em>.</h2></div>
+      <div><p class="eyebrow">Work · 11 projects</p><h2 class="h2">Every fruit, <em>picked</em>.</h2></div>
       <p>Each project is deployed with tests that prove the hard part: no double bookings, no lost messages, no oversold stock. Numbers match the fruit on the tree.</p>
     </div>
     <div class="grid" id="cards"></div>
@@ -332,11 +333,12 @@ section.block{padding-block:72px}
   <div class="wrap">
     <div class="sec-head"><div><p class="eyebrow">Skills</p><h2 class="h2">The <em>toolshed</em>.</h2></div></div>
     <div class="sk">
+      <div><h3><span style="color:#E0407A">✦</span>AI &amp; LLMs</h3><ul class="chips"><li>LLMs</li><li>Generative AI fundamentals</li><li>RAG</li><li>RAG workflows</li><li>Agentic AI</li><li>Agentic workflows</li><li>Multi-agent systems</li><li>MCP (Model Context Protocol)</li><li>Prompt engineering with LLMs</li><li>LLM application frameworks (Spring AI)</li><li>Tool calling</li><li>Embeddings &amp; vector search</li><li>LLM evaluation</li><li>OpenAI &amp; Gemini APIs</li><li>Python</li></ul></div>
       <div><h3><span style="color:#FF5A36">✦</span>Languages</h3><ul class="chips"><li>Java</li><li>JavaScript (ES6+)</li><li>TypeScript</li><li>Python</li><li>SQL</li></ul></div>
       <div><h3><span style="color:#FF9F1C">✦</span>Backend</h3><ul class="chips"><li>Spring Boot</li><li>Spring Security</li><li>Spring Cloud</li><li>Hibernate / JPA</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>GraphQL</li><li>Microservices</li><li>Apache Kafka</li><li>Socket.IO</li><li>Yjs (CRDT)</li><li>JWT</li></ul></div>
       <div><h3><span style="color:#F7B500">✦</span>Frontend</h3><ul class="chips"><li>React</li><li>Next.js</li><li>Angular</li><li>Redux Toolkit</li><li>TanStack Query</li><li>Tailwind CSS</li><li>dnd-kit</li><li>Recharts</li><li>Monaco Editor</li><li>Accessibility</li><li>Responsive design</li></ul></div>
       <div><h3><span style="color:#2BB673">✦</span>Data</h3><ul class="chips"><li>PostgreSQL</li><li>pgvector</li><li>PostGIS</li><li>MongoDB</li><li>Mongoose</li><li>Redis</li></ul></div>
-      <div><h3><span style="color:#2A7BFF">✦</span>Cloud &amp; DevOps</h3><ul class="chips"><li>Docker</li><li>Kubernetes</li><li>AWS Lambda &amp; EC2</li><li>AWS CDK</li><li>GitHub Actions</li><li>Jenkins</li><li>CI/CD</li><li>Vercel</li><li>Maven</li><li>Gradle</li></ul></div>
+      <div><h3><span style="color:#2A7BFF">✦</span>Cloud &amp; DevOps</h3><ul class="chips"><li>Docker</li><li>Kubernetes</li><li>AWS Lambda &amp; EC2</li><li>AWS CDK</li><li>GitHub Actions</li><li>Jenkins</li><li>CI/CD</li><li>Vercel</li><li>Render</li><li>Cloud deployment</li><li>Maven</li><li>Gradle</li></ul></div>
       <div><h3><span style="color:#7B4DFF">✦</span>Testing &amp; practice</h3><ul class="chips"><li>JUnit</li><li>Testcontainers</li><li>Vitest</li><li>Testing Library</li><li>Playwright</li><li>TDD</li><li>Data structures &amp; algorithms (600+ LeetCode)</li><li>Agile / Scrum</li><li>Distributed systems</li><li>Gen AI tools</li></ul></div>
     </div>
   </div>
@@ -381,42 +383,57 @@ section.block{padding-block:72px}
 <script>
 /* ============ Projects: edit here ============ */
 const PROJECTS = [
-  { n:'01', title:'MarketFlow', tag:'Event-driven marketplace', x:168, y:210, c:['#FF9A7A','#F0401F'],
+  { n:'01', title:'On-call AI Agent', tag:'Agent that takes actions safely', x:232, y:140, c:['#FFC38A','#F27B12'],
+    demo:'https://oncall-agent-d4eo.onrender.com/', github:'https://github.com/Dimple9812/AI-agent-takes-actions-safely-',
+    summary:'An AI on-call engineer that reads logs, metrics and deploys, finds the root cause and proposes a fix. Every tool call passes a policy engine first, and every restart or rollback waits for human approval.',
+    points:['Tool calling with permission scopes, dry-run mode, evidence-before-action rules and a hash-chained, append-only audit log','Test suite of 12 scripted incidents, 4 of them prompt-injection attacks; with a model that obeys injected text, policy blocked 3 of 3 unsafe actions','Live incident timeline with approval cards; real Render services are admin-only and allowlisted','Provider-agnostic LLM client (Gemini, OpenAI) that replays tool-call messages verbatim; 17 tests on PostgreSQL'],
+    stack:['Java 21','Spring Boot','Agentic AI','Tool calling','Gemini API','PostgreSQL','React','Render'] },
+  { n:'02', title:'RAG Docs Assistant', tag:'Cited answers from any document', x:520, y:270, c:['#9FA8FF','#3D4FE0'],
+    demo:'https://rag-system-1fnw.onrender.com/', github:'https://github.com/Dimple9812/RAG-System',
+    summary:'Answers questions from uploaded documents (PDF, Word, HTML, CSV, Markdown) with every claim cited to its source passage, and says “I don’t know” when the documents don’t cover it.',
+    points:['Hybrid retrieval: pgvector (HNSW) + Postgres full-text search, fused with reciprocal rank fusion, plus LLM re-ranking','Evaluation harness on 91 hand-labelled questions: keyword search reached 84.8% Recall@5 on 3,159 Kubernetes doc passages','Tables kept row by row with their headers across PDF, Word, HTML and CSV; incremental re-indexing','46 backend tests on real PostgreSQL with pgvector'],
+    stack:['Java 21','Spring AI','RAG','pgvector','Embeddings','PostgreSQL','React','Render'] },
+  { n:'03', title:'LLM Cost Optimizer', tag:'LLM gateway: routing, caching, cost', x:160, y:420, c:['#9CE5C9','#0E8F5B'],
+    demo:'https://llmopt-dashboard.onrender.com/', github:'https://github.com/Dimple9812/AI-APP',
+    summary:'A gateway in front of LLM APIs that routes each request to a cheaper or stronger model, caches answers (exact and semantic), and tracks cost and latency per API key on a dashboard.',
+    points:['Semantic cache on pgvector with safety rules for time-sensitive and personal questions','Retries, per-model circuit breakers and fallback models; resilience layer adds 3.5 µs at p50','Per-key budgets, rate limits and secret redaction in logs; benchmark harness of 134 queries','283 tests across Java, React and Python'],
+    stack:['Java 21','Spring AI','OpenAI API','pgvector','Redis','PostgreSQL','React','Render'] },
+  { n:'04', title:'MarketFlow', tag:'Event-driven marketplace', x:168, y:210, c:['#FF9A7A','#F0401F'],
     demo:'https://marketflow-demo.vercel.app/', github:'https://github.com/Dimple9812/MV-E-commerce',
     summary:'Customers buy from many sellers in one saga-based checkout, each seller ships their part, and buyers chat with sellers live. Three React apps: storefront, seller hub and admin.',
     points:['Cut checkout p95 from 4.3 s to 1.1 s, with no oversold stock under load','0 of 50,066 live chat messages lost; typing, seen ticks and optimistic sends','11 microservices with 213 backend tests, plus 54 Vitest and 8 Playwright tests','Recharts dashboards for sellers and admins in a 71 kB gzip bundle'],
     stack:['Java 21','Spring Boot','Kafka','PostgreSQL','Redis','React','TypeScript','Vite','Tailwind CSS','TanStack Query','WebSocket'] },
-  { n:'02', title:'MeshPay', tag:'Offline UPI payments · Prototype', x:312, y:118, c:['#FFE16B','#F2A900'], ink:'#3A2600',
+  { n:'05', title:'MeshPay', tag:'Offline UPI payments · Prototype', x:312, y:118, c:['#FFE16B','#F2A900'], ink:'#3A2600',
     demo:'https://meshpay-98r9.onrender.com/', github:'https://github.com/Dimple9812/UpiWithoutInternet',
     summary:'Lets phones pay with no internet. Signed, encrypted payments hop device to device over a Bluetooth mesh until one phone gets online to settle them.',
     points:['Payments signed with ECDSA and encrypted with AES-GCM','43 tests on real PostgreSQL and Redis, including a 20-upload duplicate storm, replays and cloned wallets','11-device mesh simulator to watch payments spread and settle'],
     stack:['Java 21','Spring Boot','PostgreSQL','Redis','Docker','Testcontainers'] },
-  { n:'03', title:'ReferBoard', tag:'Referral-first job search', x:446, y:196, c:['#7FB2FF','#2A63F0'],
+  { n:'06', title:'ReferBoard', tag:'Referral-first job search', x:446, y:196, c:['#7FB2FF','#2A63F0'],
     demo:'https://34-47-247-97.sslip.io/', github:'https://github.com/Dimple9812/referboard',
     summary:'Finds relevant tech jobs, shows why you match, and drafts LLM referral messages so you get referred instead of applying cold.',
     points:['13 Spring Boot services with 270+ backend tests','Matching that blends pgvector similarity with full-text search','Redis rate limit of 120 requests per minute per user'],
     stack:['Java 21','Spring Cloud','Kafka','PostgreSQL','pgvector','Redis','React'] },
-  { n:'04', title:'CodeSage AI', tag:'AI code reviewer', x:236, y:352, c:['#B79BFF','#6B3DF0'],
+  { n:'07', title:'CodeSage AI', tag:'AI code reviewer', x:236, y:352, c:['#B79BFF','#6B3DF0'],
     demo:'https://codesage-ai-fqe7.onrender.com/', github:'https://github.com/Dimple9812/codesage-ai-code-reviewer',
     summary:'Reviews GitHub repos and pull requests with PMD and an LLM, flagging bugs and security issues at the exact line with a fix, in a three-pane IDE-style workspace.',
     points:['119 tests: 86 backend and 33 frontend with Testing Library','Reviews up to 60 files / 600 KB; HMAC-verified webhooks; AES-256-GCM encrypted tokens','Monaco viewer with inline finding markers, filters and before/after fix diffs','Safe Markdown rendering with no script or HTML injection'],
     stack:['Java 21','Spring Boot','Spring Security OAuth2','PostgreSQL','React 19','TypeScript','Monaco Editor','TanStack Query'] },
-  { n:'05', title:'Distributed Ticket Booking', tag:'No double booking under load', x:462, y:360, c:['#7EE0B0','#14A06A'],
+  { n:'08', title:'Distributed Ticket Booking', tag:'No double booking under load', x:462, y:360, c:['#7EE0B0','#14A06A'],
     demo:'https://seatline-ticket-booking.onrender.com/', github:'https://github.com/Dimple9812/distributed-ticket-booking-system',
     summary:'Books seats with no double booking under load, using Redis seat locks backed by PostgreSQL row locks, idempotent payments and a Kafka outbox.',
     points:['50 buyers racing for 1 seat: exactly one wins, even with Redis down','About 276 req/s with 0 errors; Redis conflict catch raised from 6% to 100%','73 tests across locking, payments and the outbox'],
     stack:['Java 21','Spring Boot 3','PostgreSQL','Redis','Kafka','React'] },
-  { n:'06', title:'TeamOS', tag:'Real-time team workspace', x:104, y:300, c:['#FFA8CF','#E0407A'],
+  { n:'09', title:'TeamOS', tag:'Real-time team workspace', x:104, y:300, c:['#FFA8CF','#E0407A'],
     demo:'https://teamos-liart.vercel.app/', github:'https://github.com/Dimple9812/TeamOS',
     summary:'Team workspace with drag-and-drop Kanban, list and calendar views, live presence, comments, roles and AI task planning.',
     points:['Changes reach teammates in p95 3.1 ms','Versioned edits (409 on conflict) and fractional ordering for drag-and-drop','73 tests: 44 server, 21 client and 8 end-to-end'],
     stack:['React 19','TypeScript','Redux Toolkit','dnd-kit','Node.js','Express 5','Socket.IO','MongoDB'] },
-  { n:'07', title:'CanvasHub', tag:'Collaborative multi-user canvas', x:370, y:268, c:['#86E6F0','#0E9DB0'], ink:'#06323A',
+  { n:'10', title:'CanvasHub', tag:'Collaborative multi-user canvas', x:370, y:268, c:['#86E6F0','#0E9DB0'], ink:'#06323A',
     demo:'https://canvashub-gold.vercel.app/', github:'https://github.com/Dimple9812/CanvasHub-collaborative-multi-user-canvas',
     summary:'A shared whiteboard where several people draw and move shapes at once, with live cursors, offline edits that merge on reconnect, and share links.',
     points:['Syncs to 9 collaborators in p95 2.7 ms','A 20-edit burst becomes 1 database write','View-only links enforced on the server; 47 tests including Playwright'],
     stack:['React 19','TypeScript','Konva','Yjs (CRDT)','Node.js','Express 5','Socket.IO','MongoDB'] },
-  { n:'08', title:'Cloud Storage', tag:'MERN photo sharing', x:396, y:436, c:['#D2F28A','#6FAE1F'], ink:'#1F3300',
+  { n:'11', title:'Cloud Storage', tag:'MERN photo sharing', x:396, y:436, c:['#D2F28A','#6FAE1F'], ink:'#1F3300',
     demo:null, github:'https://github.com/Dimple9812/Cloud-storage',
     summary:'A MERN photo feed: an Express 5 REST API takes uploads through Multer, serves images from the ImageKit CDN and stores posts in MongoDB.',
     points:['Express 5 REST API with Multer file uploads','Images on ImageKit CDN, posts in MongoDB via Mongoose'],
